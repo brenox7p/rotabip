@@ -1,0 +1,2 @@
+por.traineddata (tessdata_best, projeto Tesseract OCR: https://github.com/tesseract-ocr/tessdata_best), empacotado por @tesseract.js-data/por (MIT).
+Os dados de idioma são distribuídos sob a Licença Apache 2.0 (texto completo em ../LICENSE.txt).
